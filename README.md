@@ -216,6 +216,7 @@
 10. [Internal Blue](https://github.com/seemoo-lab/internalblue) - Bluetooth experimentation framework based on Reverse Engineering of Broadcom Bluetooth Controllers
 11. [Android Device Security Database](https://www.android-device-security.org/client/datatable) - Database of security features of Android devices
 12. [Android Mobile Device Hardening](https://github.com/SecTheTech/AMDH) - AMDH scans and harden device's settings and list harmful installed Apps based on permissions.
+13. [Airgate](https://github.com/heyaibi/airgate) - Offline Device-Owner watchdog for hardening dedicated Android devices for cold-storage — 14 wireless/USB/system-tamper signals, reactive hardening and auto factory-reset wipe; 100% offline (no INTERNET permission, Dhizuku/DevicePolicyManager), GPL-3.0.
 13. ~~[Opcodes table for quick reference](http://ww38.xchg.info/corkami/opcodes_tables.pdf)~~
 14. ~~[APK-Downloader](http://codekiem.com/2012/02/24/apk-downloader/)~~ - seems dead now
 15. ~~[Dalvik opcodes](http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html)~~
