@@ -216,6 +216,7 @@
 10. [Internal Blue](https://github.com/seemoo-lab/internalblue) - Bluetooth experimentation framework based on Reverse Engineering of Broadcom Bluetooth Controllers
 11. [Android Device Security Database](https://www.android-device-security.org/client/datatable) - Database of security features of Android devices
 12. [Android Mobile Device Hardening](https://github.com/SecTheTech/AMDH) - AMDH scans and harden device's settings and list harmful installed Apps based on permissions.
+13. [S4](https://github.com/heyaibi/s4) - Offline Android app for BIP-39 → SLIP-39 paper backup — splits any BIP-39 seed phrase or raw entropy into 2-16 SLIP-39 shares (e.g., 6/any-3, 20-33 words) and restores from any T with fingerprint; includes verbatim Recovery Guide for decades-later restore via any SLIP-39 tool; 100% offline (no INTERNET permission), GPL-3.0.
 13. ~~[Opcodes table for quick reference](http://ww38.xchg.info/corkami/opcodes_tables.pdf)~~
 14. ~~[APK-Downloader](http://codekiem.com/2012/02/24/apk-downloader/)~~ - seems dead now
 15. ~~[Dalvik opcodes](http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html)~~
